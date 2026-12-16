@@ -4,7 +4,7 @@
 
 **Computer Programming Student | Backend & Web Application Developer**
 
-[GitHub](https://github.com/fatimegurdal2-rgb) · [LinkedIn](www.linkedin.com/in/fatimegurdal2)
+[GitHub](https://github.com/fatimegurdal2-rgb) · [LinkedIn](https://www.linkedin.com/in/fatimegurdal2)
 
 </div>
 
