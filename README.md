@@ -34,8 +34,8 @@
 
 ### 📌 Selected Projects
 
-* **[todo](https://github.com/fatimegurdal2-rgb)** — Web application built with GitHub, Supabase, and deployment workflows.
-* **[moodfood](https://github.com/fatimegurdal2-rgb)** — Project exploring the relationship between emotional states and eating habits.
+* **[todo](https://github.com/fatimegurdal2-rgb/todo)** — Web application built with GitHub, Supabase, and deployment workflows.
+* **zippey** *(Private Repository)* — Website speed & security analysis platform with AI-generated reports.
 
 ---
 
@@ -43,5 +43,3 @@
 
 * 🔹 **Internship & Practical Work:** Hands-on experience in software development and network/system processes as part of computer programming studies.
 * 🔹 **Core Focus Areas:** RESTful API development, database modeling, and deploying web applications to production.
-
-
